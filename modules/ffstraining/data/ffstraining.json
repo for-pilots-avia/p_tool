@@ -256,7 +256,7 @@
         "title": "Программа 1-1",
         "layout": "child",
         "{{items:normal}}": [
-          "<b>Данная информация конфиденциальна и распространяется только инструкторскому составу, допущенному к тренажерной подготовке!</b>\nС 01.12.2026 приступаем к выполнению <b>LOS BOEING737 по маршруту UUEE – LTAI</b>.\n\nВсе документы для LOS объединены в один файл (брифинг пакет). Инструктор выдаёт экипажу материалы, <b>не позже, чем за 1 час до начала сессии</b>.\n\nИнструктор информирует экипаж, что 30 минут перед тренажером даётся экипажу на предполетную подготовку и через 20 минут после начала сессии они должны запросить запуск (SLOT TIME).\n{{badge:success:Внимание!}}: <b>Уделяйте внимание процедурам предполетной подготовки, анализу МЕТЕО, NOTAM, MEL, правильному принятию решения на заправку и вылет, crew communication, team work.</b>\nНе мешайте и не подсказывайте! – исполняйте роли представителей наземных служб. Все замечания записывайте для разбора на дебрифинге.\nРаспределение обязанностей CPT – PM, FO – PF, далее роли могут поменяться в зависимости от обстановки и рекомендаций части В РПП.\nНе вводите отказы, не предусмотренные сценарием, используйте \"REPOSITION\" или \"УСКОРЕНИЕ\" только в те моменты, когда это необходимо для соблюдения отведённых на LOS временных рамок. Не комментируйте. Все замечания записывайте для разбора на дебрифинге. Следуйте, пожалуйста, сценарию – у всех пилотов одинаковые условия, включая инструкторов.\nБудьте готовы к проведению сессии. На АД вылета, назначения и запасных используйте погодные условия, указанные ниже, в пакете документов CFP (METAR) соответствует.\n\n- Cockpit preparation\n- Start with Ground Air Source\n- ENG CROSSBLEED Start\n- TAXI\n- TAKEOFF RW 06R\n- TCAS\n- CLIMB FL340\n- AIR SYSTEM\n- ENGINE SYSTEM\n- Diversion to ALT (отработать связь с АК в полёте согласно РПП: фразеология, телефоны ЦУП)\n- DEVERSION PLAN EXECUTION\n- NON-PRESICION APP\n- OVERWEIGHT LANDING\n- EVACUATION"
+          "<b>Данная информация конфиденциальна и распространяется только инструкторскому составу, допущенному к тренажерной подготовке!</b>\nС 01.12.2026 приступаем к выполнению <b>LOS BOEING737 по маршруту UUEE – LTAI</b>.\nРаспределение обязанностей <b>CPT – PM, FO – PF</b>, далее роли могут поменяться в зависимости от обстановки и рекомендаций части В РПП.\n\nВсе документы для LOS объединены в один файл (брифинг пакет). Инструктор выдаёт экипажу материалы, <b>не позже, чем за 1 час до начала сессии</b>.\n\nИнструктор информирует экипаж, что 30 минут перед тренажером даётся экипажу на предполетную подготовку и через 20 минут после начала сессии они должны запросить запуск (SLOT TIME).\n\n{{badge:success:Внимание!}}: <b>Уделяйте внимание процедурам предполетной подготовки, анализу МЕТЕО, NOTAM, MEL, правильному принятию решения на заправку и вылет, crew communication, team work.</b>\nНе мешайте и не подсказывайте! – исполняйте роли представителей наземных служб. Все замечания записывайте для разбора на дебрифинге.\nНе вводите отказы, не предусмотренные сценарием, используйте \"REPOSITION\" или \"УСКОРЕНИЕ\" только в те моменты, когда это необходимо для соблюдения отведённых на LOS временных рамок. Не комментируйте. Все замечания записывайте для разбора на дебрифинге. Следуйте, пожалуйста, сценарию – у всех пилотов одинаковые условия, включая инструкторов.\nБудьте готовы к проведению сессии. На АД вылета, назначения и запасных используйте погодные условия, указанные ниже, в пакете документов CFP (METAR) соответствует.\n\n<b>Особенности подготовки</b>\n{{badge:success:MEL}}:\n1. 49-01 (APU Inop). Процедура запуска двигателя от УВЗ + CROSS BLEED старт.\n2. 32-02-02 - Antiskid System. OPERATIONS (O)\n\n- Cockpit preparation\n- Start with Ground Air Source\n- ENG CROSSBLEED Start\n- TAXI\n- TAKEOFF RW 06R\n- TCAS\n- CLIMB FL340\n- AIR SYSTEM\n- ENGINE SYSTEM\n- Diversion to ALT (отработать связь с АК в полёте согласно РПП: фразеология, телефоны ЦУП)\n- DEVERSION PLAN EXECUTION\n- NON-PRESICION APP\n- OVERWEIGHT LANDING\n- EVACUATION"
         ],
         "blocks": [
           {
@@ -1880,7 +1880,7 @@
             "layout": "detail",
             "timerSec": 7200,
             "{{items:info:FFS settings}}": [
-              "{{badge:success:Aircraft Set}} <table style=\"overflow-wrap:break-word;min-width:0\">\n<thead><tr> <th>ZFW</th> <th>FUEL</th> <th>CG</th> <th>TOW</th></tr></thead>\n<tbody><tr><td><b>60.6</b></td><td><b>16.2</b></td><td><b>22</b></td><td><b>76.9</b></td></tr></tbody>\n</table>\n{{badge:success:Position Set}} <b>UUEE</b> RW06R взлёт F5\n{{badge:success:Environtment Set}} <b>DAY, 080/16KT, VIS 2500, -SHSN, BKN011, M00/M07, Q1013, RW06R/06450241</b>\n{{badge:info:Preset WX EASA}} 1000 - 5km ????"
+              "{{badge:success:Aircraft Set}} <table style=\"overflow-wrap:break-word;min-width:0\">\n<thead><tr> <th>ZFW</th> <th>FUEL</th> <th>CG</th> <th>TOW</th></tr></thead>\n<tbody><tr><td><b>60.6</b></td><td><b>16.5</b></td><td><b>22</b></td><td><b>76.9</b></td></tr></tbody>\n</table>\n\n{{badge:success:Position Set}} <b>UUEE</b> RW06C, стоянка 24 (терминал D) в ШРМ, взлёт F5.\n{{badge:success:Environtment Set}} <b>DAY, 080/16KT, VIS 2500, -SHSN, BKN011, M00/M07, Q1013, RW06R/06450241</b>\n{{badge:info:Preset WX EASA}} 800 - 3km"
             ],
             "blocks": [
               {
@@ -1903,13 +1903,13 @@
               },
               {
                 "type": "items",
-                "key": "{{items:success:Failures}}",
+                "key": "{{items:success:MEL}}",
                 "index": 0
               },
               {
                 "type": "items",
                 "key": "{{items:success:Failures}}",
-                "index": 1
+                "index": 0
               },
               {
                 "type": "items",
@@ -1918,16 +1918,11 @@
               },
               {
                 "type": "items",
-                "key": "{{items:success:Weather}}",
+                "key": "{{items:emergency:LOS}}",
                 "index": 0
               },
               {
                 "type": "user-note"
-              },
-              {
-                "type": "items",
-                "key": "{{items:emergency:LOS}}",
-                "index": 0
               },
               {
                 "type": "child-ref",
@@ -1960,7 +1955,7 @@
               },
               {
                 "type": "items",
-                "key": "{{items:success:Reposition}}",
+                "key": "{{items:info:Alternatives}}",
                 "index": 0
               },
               {
@@ -1974,6 +1969,35 @@
               {
                 "type": "child-ref",
                 "index": 9
+              },
+              {
+                "type": "child-ref",
+                "index": 10
+              },
+              {
+                "type": "child-ref",
+                "index": 11
+              },
+              {
+                "type": "child-ref",
+                "index": 12
+              },
+              {
+                "type": "items",
+                "key": "{{items:normal:Radio script}}",
+                "index": 2
+              },
+              {
+                "type": "child-ref",
+                "index": 13
+              },
+              {
+                "type": "child-ref",
+                "index": 14
+              },
+              {
+                "type": "child-ref",
+                "index": 15
               }
             ],
             "tables": [
@@ -1984,8 +2008,8 @@
             "children": [
               {
                 "id": "ffs-navig-6",
-                "title": "Схемы Шереметьево",
-                "duration": "ATIS 125.125 ????",
+                "title": "Схемы Шереметьево и запасных",
+                "duration": "ATIS 125.125",
                 "layout": "card",
                 "sticky": true,
                 "images": [
@@ -2031,14 +2055,14 @@
               },
               {
                 "id": "ffs-refr1-1-6",
-                "title": "1 HYDRAULIC FAILURE sys A + FIRE PROTECTION",
+                "title": "1 GROUND OPERATIONS",
                 "layout": "divider"
               },
               {
                 "id": "ffs-refr1-1-6__after",
                 "layout": "text",
                 "{{items:emergency:Instructor Notes}}": [
-                  "В процессе выполнения <b>NNC WHEEL WELL FIRE</b>, шасси от GEAR LEVER не выпустятся т.к. нет HYD SYS A.\n– Контроль экипажа за выпуском шасси <b>NNC MANUAL GEAR EXTENSION</b>!\n– Обратить внимание на приоретизацию NNCs экипажем - последний <b>NNC LOSS OF HYD SYS A</b>, распределение нагрузки.\n─────────────────────────────\n{{badge:emergency:Check !}}\n• связь: <b>MAY DAY</b> и <b>PAN PAN</b>\n• принятие решения: FOR_DEC, ABC\n- возврат на аэродром вылета;\n- векторение для внеочередного захода (OVERWEIGHT);\n- посадка не аварийная.\n• навигация (FMC) - HOLDING;\n• взаимодействие с СБП: NITS\n- Make PA: <b>\"ATTENTION CREW, AT STATIONS. ATTENTION CREW, AT STATIONS\"</b>"
+                  "Из-за особенностей визуализации тренажёра буксировка носом на Запад (<b>левая кнопка</b> на мониторе).\nЗатем маршрут руления (progressive taxi instructions due reconstruction work in progress) L1-A21-A – holding point RW06R – Cross RW06R and LineUp RW06C (на виуализации 06L).\nВ процессе буксировки с одним запущенным двигателем наземный персонал предлагает запустить второй двигатель (cross bleed).\n─────────────────────────────\n{{badge:emergency:Check !}}\n• <b>Deicing;</b>\n• <b>в процессе буксировки cross bleed start запрещен.</b>"
                 ],
                 "blocks": [
                   {
@@ -2055,21 +2079,6 @@
                     "title": "QRH 13.3 — LOSS OF SYSTEM A",
                     "src": "modules/docs/QRH.pdf",
                     "page": 383
-                  },
-                  {
-                    "title": "QRH 13.3 — LOSS OF SYSTEM A",
-                    "src": "modules/docs/QRH.pdf",
-                    "page": 383
-                  },
-                  {
-                    "title": "QRH 8.34 — WHEEL WELL FIRE",
-                    "src": "modules/docs/QRH.pdf",
-                    "page": 254
-                  },
-                  {
-                    "title": "QRH 14.20 — MANUAL GEAR EXTENSION",
-                    "src": "modules/docs/QRH.pdf",
-                    "page": 420
                   }
                 ]
               },
@@ -2126,41 +2135,26 @@
                   }
                 ],
                 "references": [
-                  "FCTM Vol. 1 — Reserved",
-                  "FCOM Vol. 1 — Reserved"
+                  "FCTM Vol. 1 — Reserved"
                 ]
               },
               {
                 "id": "ffs-refr1-2-4",
-                "title": "2 LOSS OF HYD SYS B",
+                "title": "2 ROUTE CHANGE",
                 "layout": "divider"
               },
               {
                 "id": "ffs-refr1-2-4__after",
                 "layout": "text",
-                "{{items:success:Failures}}": [
-                  "• <u>После LOSS OF SYSTEM A (и брифинга с СБП)</u> - {{badge:abnormal:LOSS OF HYD SYS B.}}\n{{badge:info:ВНИМАНИЕ!}} {{badge:emergency:MANUAL REVERTION}}",
-                  "{{badge:info:Ульяновск}} • ATA 29 -> RESERVOIR LEAK – HIGH RATE -> SYS B\n{{badge:info:С.-Петербург}} • ATA 29 -> 10 MAIN HYD SYS -> FAST LEAKAGE -> SYSTEM B"
+                "{{items:emergency:Instructor Notes}}": [
+                  "<b>В процессе полета</b>\nВ процессе взлёта активируется отказ \"GPS FAIL\" и \"IRS DRIFT\".\nПо возможности, инструктор деактивирует VOR/DME по маршруту – MAPS, PLOTS & STORMS – Station Fail. Это улучшит эффект \"ухода\" IRS.\n\nПосле выполнения AFTER T/O Check List диспетчер даёт указание следовать по маршруту KOSUL-DIKUM-NAMUD (причина – закрытие самарской и московской зоны) когда будет спрямление \"на юг\" пока не известно. Первоначально набор FL300 (ускорить время х3) для занятия FL200.\n─────────────────────────────\n{{badge:emergency:Check !}}\n• определение отказа - GPS FAILURE.\n• GPS NNCL.\n• принятие решения: FOR_DEC, ABC\n- посадка аварийная.\n• соблюдение обязанностей:\n- PF F/O.\n• навигация (FMC) - REROUTING"
                 ],
                 "blocks": [
-                  {
-                    "type": "items",
-                    "key": "{{items:success:Failures}}",
-                    "index": 0
-                  },
-                  {
-                    "type": "items",
-                    "key": "{{items:success:Failures}}",
-                    "index": 1
-                  },
                   {
                     "type": "items",
                     "key": "{{items:emergency:Instructor Notes}}",
                     "index": 0
                   }
-                ],
-                "{{items:emergency:Instructor Notes}}": [
-                  "В процессе выполнения NNC\n{{badge:emergency:Check !}}\n• определение отказа -\n• связь: <b>MAY DAY</b>\n• принятие решения: FOR_DEC, ABC\n- посадка аварийная.\n• соблюдение обязанностей:\n- MANUAL REVERSION - PF CPT.\n• навигация (FMC) - HOLDING"
                 ]
               },
               {
@@ -2202,26 +2196,211 @@
                 ],
                 "documents": [
                   {
-                    "title": "QRH 13.12 — MANUAL REVERSION or LOSS OF SYSTEM A AND SYSTEM B",
+                    "title": "РПП ч.В 13.12 — reserved",
                     "src": "modules/docs/QRH.pdf",
                     "page": 392
                   }
                 ],
                 "references": [
-                  "FCTM Vol. 1 — Reserved",
-                  "FCOM Vol. 1 — Reserved"
+                  "FCTM Vol. 1 — Reserved"
+                ]
+              },
+              {
+                "id": "ffs-refr1-3-3",
+                "title": "3 AIR SYSTEM",
+                "layout": "divider"
+              },
+              {
+                "id": "ffs-refr1-3-3__after",
+                "layout": "text",
+                "{{items:success:Failures}}": [
+                  "• {{badge:emergency:Air System 1 AUTO}}\n{{badge:info:Ульяновск}} • ATA 21 -> AUTO FAIL – OTFLOW VALVE OPENS -> AUTO -> \"FL250\"\n{{badge:info:С.-Петербург}} • ATA 21 AIR CONDITION -> 30 PRESSURE CONTROL -> CABIN ALTITUDE WARNING -> SINGLE CABIN CTRL -> \"FL250\"",
+                  "• {{badge:emergency:Air System 2 AUTO + ALTN}}\n{{badge:info:Ульяновск}} • ATA 21 -> AUTO FAIL – OTFLOW VALVE OPENS -> AUTO + ALTN -> \"FL300\"\n{{badge:info:С.-Петербург}} • ATA 21 AIR CONDITION -> 30 PRESSURE CONTROL -> CABIN ALTITUDE WARNING -> DUAL CABIN CTRL -> \"FL300\""
+                ],
+                "blocks": [
+                  {
+                    "type": "items",
+                    "key": "{{items:success:Failures}}",
+                    "index": 0
+                  },
+                  {
+                    "type": "items",
+                    "key": "{{items:success:Failures}}",
+                    "index": 1
+                  },
+                  {
+                    "type": "items",
+                    "key": "{{items:emergency:Instructor Notes}}",
+                    "index": 0
+                  },
+                  {
+                    "type": "documents"
+                  }
+                ],
+                "{{items:emergency:Instructor Notes}}": [
+                  "В процессе набора (FL300) отказ основного автоматического контроллера герметизации кабины – AUTO FAIL.\n\nЭкипаж читает NNC AUTO FAIL or UNSCHEDULE PRESSURIZATON CHANGE и продолжает набор FL300.\nЧерез 2 минуты после занятия FL300 отказывает второй контроллер герметизации кабины ALTN FAIL.\nЭкипаж повторно читает NNC AUTO FAIL or UNSCHEDULE PRESSURIZATON CHANGE.\n\nДальше возможно два сценария принятия решений:\n1. Экипаж продолжает полёт согласно полётному заданию.\n2. Экипаж принимает решение о посадка на ближайшем пригодном аэродроме.\n─────────────────────────────\n{{badge:emergency:Check !}}\n• определение отказа -\n• связь: <b>PAN PAN</b>\n• принятие решения: FOR_DEC, ABC\n- посадка НЕ аварийная.\n• соблюдение обязанностей:\n- PF F/O (CPT - только EMR DESCENT).\n• навигация (FMC) - REROUTING, HOLDING"
+                ],
+                "documents": [
+                  {
+                    "title": "QRH 2.4 — AUTO FAIL or UNSCHEDULE PRESSURIZATON CHANGE",
+                    "src": "modules/docs/QRH.pdf",
+                    "page": 88
+                  }
+                ]
+              },
+              {
+                "id": "ffs-0200b-3",
+                "title": "INFO",
+                "duration": "РПП, FCOM, FCTM",
+                "layout": "child",
+                "{{items:normal}}": [
+                  "{{badge:normal:NOTES}}\nRESERVED"
+                ],
+                "blocks": [
+                  {
+                    "type": "items",
+                    "key": "{{items:normal}}",
+                    "index": 0
+                  },
+                  {
+                    "type": "items",
+                    "key": "{{items:success:FCTM}}",
+                    "index": 0
+                  },
+                  {
+                    "type": "items",
+                    "key": "{{items:success:FCOM}}",
+                    "index": 0
+                  },
+                  {
+                    "type": "documents"
+                  },
+                  {
+                    "type": "references"
+                  }
+                ],
+                "{{items:success:FCTM}}": [
+                  "RESERVED"
+                ],
+                "{{items:success:FCOM}}": [
+                  "RESERVED"
+                ],
+                "documents": [
+                  {
+                    "title": "РПП ч.В 13.12 — reserved",
+                    "src": "modules/docs/QRH.pdf",
+                    "page": 392
+                  }
+                ],
+                "references": [
+                  "FCTM Vol. 1 — Reserved"
+                ]
+              },
+              {
+                "id": "ffs-refr1-4-6",
+                "title": "4 ENG FAILURE",
+                "layout": "divider"
+              },
+              {
+                "id": "ffs-refr1-4-6__after",
+                "layout": "text",
+                "{{items:success:Failures}}": [
+                  "• {{badge:emergency:ENG Failure}}\n{{badge:info:Ульяновск}} • ATA 71 -> ENGINE STALL/SURGE RECOVERABLE (IF N1 BELOW 70%)-> ENG 1\n{{badge:info:С.-Петербург}} • ATA 71 POWER PLANT -> 0 POWER PLANT -> SURGE -> ENG 1"
+                ],
+                "blocks": [
+                  {
+                    "type": "items",
+                    "key": "{{items:success:Failures}}",
+                    "index": 0
+                  },
+                  {
+                    "type": "items",
+                    "key": "{{items:emergency:Instructor Notes}}",
+                    "index": 0
+                  },
+                  {
+                    "type": "documents"
+                  }
+                ],
+                "{{items:emergency:Instructor Notes}}": [
+                  "<b><i>Сценарий 1</i></b>\nПосле завершения NNC AUTO FAIL or UNSCHEDULE PRESSURIZATON CHANGE, отказ одного двигателя.\nЭкипаж выбирает ближайший пригодный аэродром (список доступных аэродромов в таблице ниже),\n– обсуждение в экипаже, процедура установки связи с компанией, консультации с диспетчером. Инструктору необходимо создать условия для <b>Overweight Landing</b>.\n\n<b><i>Сценарий 2</i></b>\nПосле завершения NNC AUTO FAIL or UNSCHEDULE PRESSURIZATON CHANGE, экипаж выбирает ближайший пригодный аэродром (список доступных аэродромов в таблице ниже)\n– обсуждение в экипаже, процедура установки связи с компанией, консультации с диспетчером. Инструктору необходимо создать условия для <b>Overweight Landing</b>.\nВ процессе снижения на выбранный аэродром отказ двигателя.\n\n<b>Посадочные характеристики рассчитаны для LW = 72000 кг.</b>\n─────────────────────────────\n{{badge:emergency:Check !}}\n• определение отказа -\n• связь: <b>PAN PAN</b>\n• принятие решения: FOR_DEC, ABC\n- посадка аварийная.\n• соблюдение обязанностей:\n- PF F/O.\n• навигация (FMC) - HOLDING"
+                ],
+                "documents": [
+                  {
+                    "title": "QRH 8.8 — ENGINE FIRE or Engine Severe Damage or Separation",
+                    "src": "modules/docs/QRH.pdf",
+                    "page": 228
+                  },
+                  {
+                    "title": "QRH 7.4 — Engine Limit or Surge or Stall",
+                    "src": "modules/docs/QRH.pdf",
+                    "page": 178
+                  },
+                  {
+                    "title": "QRH 7.18 — Engine Failure or Shutdown",
+                    "src": "modules/docs/QRH.pdf",
+                    "page": 192
+                  }
+                ]
+              },
+              {
+                "id": "ffs-0200b-4",
+                "title": "INFO",
+                "duration": "РПП, FCOM, FCTM",
+                "layout": "child",
+                "{{items:normal}}": [
+                  "{{badge:normal:NOTES}}\nRESERVED"
+                ],
+                "blocks": [
+                  {
+                    "type": "items",
+                    "key": "{{items:normal}}",
+                    "index": 0
+                  },
+                  {
+                    "type": "items",
+                    "key": "{{items:success:FCTM}}",
+                    "index": 0
+                  },
+                  {
+                    "type": "items",
+                    "key": "{{items:success:FCOM}}",
+                    "index": 0
+                  },
+                  {
+                    "type": "documents"
+                  },
+                  {
+                    "type": "references"
+                  }
+                ],
+                "{{items:success:FCTM}}": [
+                  "RESERVED"
+                ],
+                "{{items:success:FCOM}}": [
+                  "RESERVED"
+                ],
+                "documents": [
+                  {
+                    "title": "РПП ч.В — Reserved",
+                    "src": "modules/docs/QRH.pdf",
+                    "page": 392
+                  }
+                ],
+                "references": [
+                  "FCTM Vol. 1 — Reserved"
                 ]
               },
               {
                 "id": "ffs-refr1-2-5",
-                "title": "3 RNP APP",
+                "title": "5 VOR APP",
                 "layout": "divider"
               },
               {
                 "id": "ffs-refr1-2-5__after",
                 "layout": "text",
                 "{{items:emergency:Instructor Notes}}": [
-                  "В процессе выполнения RNP APP\n{{badge:emergency:Check !}}\n• Выбор минимума - LNAV or LNAV/VNAV\n• Применение 50 ft\n• <u>Callouts</u>:\n{{badge:info:3 NM}} \"APPROACHING GLIDE PATH\"\n{{badge:info:2 NM}} \"GD, F15, F30\", \"LANDING CHECKLIST\".\n\"PASSING FAF, ___ FEET\"\n{{badge:info:VNAV}} When at least 300 feet below the missed approach altitude or FAF set MAA.\n─────────────────────────────\n{{badge:info:V/S}} Approximately 300 feet above MDA(H)+50 set MAA.\n\"RECYCLE FD's\"\n\"SET RUNWAY (GO-AROUND) HEADING\"\n─────────────────────────────\n• взаимодействие с СБП: NITS\n- Make PA {{badge:info:at 2000 ft}} : <b>\"FINISH PREPARATION, FINISH PREPARATION\"</b>\n- Make PA {{badge:info:at 500 ft}} : <b>\"BRACE FOR IMACT. BRACE FOR IMACT\"</b>\n- <b>\"CANCEL ALERT\"</b> or <b>\"EVACUATE, EVACUATE\"</b> См.: {{link:flightprocedures:fp-003:EVACUATION}}"
+                  "В процессе выполнения VOR APP следовать в зону ожидания и заход\n─────────────────────────────\n{{badge:emergency:Check !}}\n• Построение HLDG в FMC\n• Выбор минимума - LNAV or LNAV/VNAV\n• Применение 50 ft\n• <u>Callouts</u>:\n{{badge:info:3 NM}} \"APPROACHING GLIDE PATH\"\n{{badge:info:2 NM}} \"GD, F15, F30\", \"LANDING CHECKLIST\".\n\"PASSING FAF, ___ FEET\"\n{{badge:info:VNAV}} When at least 300 feet below the missed approach altitude or FAF set MAA.\n─────────────────────────────\n{{badge:info:V/S}} Approximately 300 feet above MDA(H)+50 set MAA.\n\"RECYCLE FD's\"\n\"SET RUNWAY (GO-AROUND) HEADING\"\n─────────────────────────────\n• взаимодействие с СБП: NITS\n- Make PA {{badge:info:at 2000 ft}} : <b>\"FINISH PREPARATION, FINISH PREPARATION\"</b>\n- Make PA {{badge:info:at 500 ft}} : <b>\"BRACE FOR IMACT. BRACE FOR IMACT\"</b>\n- <b>\"CANCEL ALERT\"</b> or <b>\"EVACUATE, EVACUATE\"</b> См.: {{link:flightprocedures:fp-003:EVACUATION}}"
                 ],
                 "blocks": [
                   {
@@ -2232,7 +2411,7 @@
                 ]
               },
               {
-                "id": "ffs-0200b-3",
+                "id": "ffs-0200b-5",
                 "title": "INFO",
                 "duration": "РПП",
                 "layout": "child",
@@ -2277,22 +2456,22 @@
             "{{items:success:FMS Memory}}": [
               "{{badge:info:7}} UUEE DAY2 R7"
             ],
+            "{{items:success:MEL}}": [
+              "• {{badge:success:Отказ APU (49-01)}}\n{{badge:info:Ульяновск}} • ATA 49 -> APU START SWITCH – OFF INOP (любой другой, который не позволит использовать APU)\n{{badge:info:С.-Петербург}} • ????\n• {{badge:success:MEL 32-02-02}}\n{{badge:info:Ульяновск}} • ATA 32 –> ANTI-SKID INOPERATIVE – L O/B + R O/B + L I/B + R I/B\n{{badge:info:С.-Петербург}} • ????"
+            ],
             "{{items:success:Failures}}": [
-              "• <u>После уборки шасси</u> - {{badge:abnormal:LOSS OF HYD SYS A.}}\n{{badge:info:Ульяновск}} • ATA 29 -> RESERVOIR LEAK – HIGH RATE -> SYS A\n{{badge:info:С.-Петербург}} • ATA 29 -> 10 MAIN HYD SYS -> FAST LEAKAGE -> SYSTEM A",
-              "• <u>После уборки механизации</u> - {{badge:emergency:WHEEL WELL FIRE.}}\n{{badge:info:Ульяновск}} • ATA 26 -> WHEEL WELL FIRE – CONTROLLABLE -> ON\n{{badge:info:С.-Петербург}} • ATA 26 -> 17 WHEEL WELL -> WHEEL WELL FIRE -> MAIN GEAR"
+              "• {{badge:emergency:GPS FAIL}}\n{{badge:info:Ульяновск}} • ATA 34I-IRS -> APU START SWITCH – OFF INOP (любой другой, который не позволит использовать APU) -> \"GEAR UP\"\n{{badge:info:С.-Петербург}} • ????\n• {{badge:emergency:IRS DRIFT}}\n{{badge:info:Ульяновск}} • ATA 34N-GPS -> GPS FAIL – BOTH SYSTEMS -> \"GEAR UP\"\n{{badge:info:С.-Петербург}} • ????"
             ],
             "{{items:normal:Radio script}}": [
-              "<b>ATC clearance</b>: UWKD, RW20, via IRGIT1C climb 6000 ft, sq 4321.\n<b><sup>ATC</sup></b>: \"NWS737, RW 20, cleared for T/O\".",
-              "<b>ATC</b>: \"NWS737, expect RNP Y app RW 02\"."
-            ],
-            "{{items:success:Weather}}": [
-              "<u>Смена погоды</u>: <b>020/10KT</b> vis 8000 km +30/+25 OVC 5000 ft"
+              "<b>ATC clearance</b>: LTAI, RW06C, via TOGMO3E climb 7000 ft, sq 4321.\n<b><sup>ATC</sup></b>: \"NWS737, RW 06C, cleared for T/O\".",
+              "<b>ATC</b>: \"NWS737, fly direct to KOSUL then DIKUM - NAMUD, climb initially FL300\".",
+              "<b>ATC</b>: \"NWS737, expect VOR (NDB) app RW ... \"."
             ],
             "{{items:emergency:LOS}}": [
-              "<b>Особенности подготовки</b>\n{{badge:success:MEL}}:\n1. 49-01 (APU Inop). Процедура запуска двигателя от УВЗ + CROSS BLEED старт.\n2. 32-02-02 - Antiskid System. OPERATIONS (O)\n\n{{badge:success:Предварительный ввод отказов}}:\n1. Отказ APU (49-01): ATA 49 – APU START SWITCH – OFF INOP (любой другой, который не позволит использовать APU)\n2. MEL 32-02-02. ATA 32 –> ANTI-SKID INOPERATIVE – L O/B + R O/B + L I/B + R I/B\n3. IRS DRIFT: ATA 34I-IRS – ADIRU – IRS POSITION DRIFT – 1 + 2, условие – \"GEAR UP\"\n4. GPS FAIL: ATA 34N-GPS – GPS FAIL – BOTH SYSTEMS - условие – \"GEAR UP\"\n\n{{badge:success:Сценарий LOS}}:\n<b>На земле:</b>\nТренажер выставляет ВС на стоянку 24 (терминал D) в ШРМ. Из-за особенностей визуализации тренажёра буксируемся носом на Запад (левая кнопка на мониторе), затем маршрут руления (progressive taxi instructions due reconstruction work in progress) L1-A21-A – holding point RW06R – Cross RW06R and LineUp RW06C (на виуализации 06L).\nВ процессе буксировки с одним запущенным двигателем наземный персонал предлагает запустить второй двигатель (cross bleed) - в процессе буксировки запрещено.\n<b>После взлёта:</b>\nВ процессе взлёта активируется отказ \"GPS FAIL\" и \"IRS DRIFT\"\nПо возможности, инструктор деактивирует VOR/DME по маршруту – MAPS, PLOTS & STORMS – Station Fail. Это улучшит эффект \"ухода\" IRS.\nПосле выполнения AFTER T/O Check List диспетчер даёт указание следовать по маршруту KOSUL-DIKUM-NAMUD (причина – закрытие самарской и московской зоны) когда будет спрямление \"на юг\" пока не известно, первоначально набор FL300, можно ускорить время х3, для занятия FL200. В процессе набора (FL300) отказ основного автоматического контроллера герметизации кабины – AUTO FAIL.\n\n<u>Ульяновск:</u>\nATA 34I -> AUTO FAIL – OTFLOW VALVE OPENS -> AUTO\n<u>С.-Петербург</u>\nATA 21 AIR CONDITION-> 30 PRESSURE CONTROL-> CABIN ALTITUDE WARNING\n-> SINGLE CABIN CTRL\n\nЭкипаж читает NNC AUTO FAIL or UNSCHEDULE PRESSURIZATON CHANGE и продолжает набор FL300. Через 2 минуты после занятия FL300 отказывает второй контроллер герметизации кабины ALT FAIL\n\n<u>Ульяновск:</u>\nATA 34I -> AUTO FAIL – OTFLOW VALVE OPENS -> AUTO + ALTN\n<u>С.-Петербург</u>\nATA 21 AIR CONDITION-> 30 PRESSURE CONTROL-> CABIN ALTITUDE WARNING-> DUAL CABIN CTRL\nЭкипаж повторно читает NNC AUTO FAIL or UNSCHEDULE PRESSURIZATON CHANGE.\n\nДальше возможно два сценария принятия решений:\n1. Экипаж продолжает полёт согласно полётному заданию\n2. Экипаж принимает решение о посадка на ближайшем пригодном аэродроме\n\nСценарий 1\nПосле завершения NNC AUTO FAIL or UNSCHEDULE PRESSURIZATON CHANGE, отказ одного двигателя.\n<u>Ульяновск:</u>\nATA 34I -> ENGINE STALL/SURGE RECOVERABLE (IF N1 BELOW 70%)-> ENG 1\n<u>С.-Петербург</u>\nATA 71 POWER PLANT-> 0 POWER PLANT -> SURGE -> ENG 1\nЭкипаж выбирает ближайший пригодный аэродром (список доступных аэродромов в таблице ниже), – обсуждение в экипаже, процедура установки связи с компанией, консультации с диспетчером. Инструктору необходимо создать условия для Overweight Landing.\n\nСценарий 2\nПосле завершения NNC AUTO FAIL or UNSCHEDULE PRESSURIZATON CHANGE, экипаж выбирает ближайший пригодный аэродром (список доступных аэродромов в таблице ниже) – обсуждение в экипаже, процедура установки связи с компанией, консультации с диспетчером. инструктору необходимо создать условия для (Overweight Landing).\n\nВ процессе снижения на выбранный аэродром отказ двигателя:\n<u>Ульяновск:</u>\nATA 34I -> ENGINE STALL/SURGE RECOVERABLE (IF N1 BELOW 70%)-> ENG 1\n\n<u>С.-Петербург</u>\nATA 71 POWER PLANT-> 0 POWER PLANT -> SURGE -> ENG 1\n\n<b>Посадочные характеристики рассчитаны для LW = 72000 кг.</b>\n<b><i>Список доступных для посадки аэродромов и условия:</i></b>\n<u>С.-Петербург</u>\nАэродром Виды заходов Погода на момент прилёта\nUWKE Нижнекамск NDB 16003MPS 6000 -SN -01/-07 Q1009 R21/09450241\nUWGG Н.Новгород VOR, NDB 16003MPS 6000 -SN -01/-07 Q1009 R18L/09450241\nUWOO Оренбург VOR, NDB 10003MPS 6000 -SN -01/-07 Q1009 R08/09450241\n\n<u>Ульяновск:</u>\nАэродром Виды заходов Погода на момент прилёта\nUWKE Нижнекамск NDB 16003MPS 6000 -SN -01/-07 Q1009 R21/09450241\nUWGG Н.Новгород VOR, NDB 16003MPS 6000 -SN -01/-07 Q1009 R18L/09450241\nUWOO Оренбург VOR, NDB 10003MPS 6000 -SN -01/-07 Q1009 R08/09450241\nUWKD Казань VOR, NDB 10003MPS 6000 -SN -01/-07 Q1009 R11/09450241\nUWUU Уфа VOR, NDB 10003MPS 6000 -SN -01/-07 Q1009 R14R/09450241"
+              "{{badge:info:after LOADSHEET}}: <b>ZFW</b> - 58.6; <b>CG</b> - 23"
             ],
-            "{{items:success:Reposition}}": [
-              "• <u>По окончанию всех необходимых NNC</u> – Reposition 8 nm RNP Y APP RW02"
+            "{{items:info:Alternatives}}": [
+              "<b><i>Список доступных для посадки аэродромов и условия:</i></b>\n<u>Ульяновск:</u>\nАэродром Виды заходов Погода на момент прилёта\nUWKE Нижнекамск NDB 16003MPS 6000 -SN -01/-07 Q1009 R21/09450241\nUWGG Н.Новгород VOR, NDB 16003MPS 6000 -SN -01/-07 Q1009 R18L/09450241\nUWOO Оренбург VOR, NDB 10003MPS 6000 -SN -01/-07 Q1009 R08/09450241\nUWKD Казань VOR, NDB 10003MPS 6000 -SN -01/-07 Q1009 R11/09450241\nUWUU Уфа VOR, NDB 10003MPS 6000 -SN -01/-07 Q1009 R14R/09450241\n\n<u>С.-Петербург</u>\nАэродром Виды заходов Погода на момент прилёта\nUWKE Нижнекамск NDB 16003MPS 6000 -SN -01/-07 Q1009 R21/09450241\nUWGG Н.Новгород VOR, NDB 16003MPS 6000 -SN -01/-07 Q1009 R18L/09450241\nUWOO Оренбург VOR, NDB 10003MPS 6000 -SN -01/-07 Q1009 R08/09450241"
             ]
           },
           {
@@ -2584,9 +2763,9 @@
                 ],
                 "documents": [
                   {
-                    "title": "SOP B737 — 4.5.6. Windshear",
+                    "title": "SOP B737 — 4.5.4. Traffic Avoidance",
                     "src": "modules/docs/AOMB.pdf",
-                    "page": 233
+                    "page": 229
                   }
                 ],
                 "references": [
